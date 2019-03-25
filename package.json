@@ -17,7 +17,7 @@
   "license": "MIT",
   "homepage": "https://markjs.io/",
   "author": {
-    "name": "Julian Kühnel",
+    "name": "Julian K\u00fchnel",
     "url": "https://github.com/julmot"
   },
   "description": "Highlight keywords using JavaScript. Intended for every use case. Can e.g. be used to mark text in search results.",
@@ -32,8 +32,8 @@
     "karma-ci": "karma start build/karma.config-ci.js",
     "jsdoc": "jsdoc src/lib/ -d build/doc -R README.md -P package.json -r",
     "compile": "rollup -c build/rollup.config.js",
-    "build": "npm run eslint && npm run compile && npm run karma && npm run jsdoc",
-    "dev": "nodemon --exec \"npm run eslint && npm run compile\" --watch src/ --watch test/ -e js,html",
+    "build": "node init && npm run eslint && npm run compile && npm run karma && npm run jsdoc",
+    "dev": "node init && nodemon --exec \"npm run eslint && npm run compile\" --watch src/ --watch test/ -e js,html",
     "test": "npm run build"
   },
   "devDependencies": {
@@ -58,7 +58,7 @@
     "karma-summary-reporter": "^1.4.0",
     "nodemon": "^1.14.10",
     "phantomjs-prebuilt": "^2.1.16",
-    "rollup": "^0.67.0",
+    "rollup": "^1.7.3",
     "rollup-plugin-babel": "^4.0.1",
     "rollup-plugin-cleanup": "^3.0.0",
     "rollup-plugin-commonjs": "^9.0.0",
